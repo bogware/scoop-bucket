@@ -1,0 +1,22 @@
+{
+    "version": "1.15.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bogware/bogform/releases/download/v1.15.0/bogform_1.15.0_windows_amd64.zip",
+            "bin": [
+                "bogform.exe"
+            ],
+            "hash": "37344d58201aac395ce608e5b294f4a25b9521a4acde4cce6dafa8698a236afb"
+        },
+        "arm64": {
+            "url": "https://github.com/bogware/bogform/releases/download/v1.15.0/bogform_1.15.0_windows_arm64.zip",
+            "bin": [
+                "bogform.exe"
+            ],
+            "hash": "2e6c3251211be656b08500f37f937b6f570e1900d1b7bc3513c5a433f18a615a"
+        }
+    },
+    "homepage": "https://github.com/bogware/bogform",
+    "license": "MPL-2.0",
+    "description": "Manage cloud infrastructure from your repository, without a hosted platform."
+}
