@@ -1,8 +1,14 @@
-# Bogform Scoop bucket
+# bogware Scoop bucket
+
+Scoop manifests for bogware's command-line tools.
 
 ```powershell
 scoop bucket add bogware https://github.com/bogware/scoop-bucket
-scoop install bogware/bogform
 ```
 
-Manifests here are published automatically by Bogform's release workflow. Don't edit them by hand.
+| Tool | Install |
+|---|---|
+| [Bogform](https://github.com/bogware/bogform) | `scoop install bogware/bogform` |
+| [Disk Space Cowboy](https://github.com/bogware/disk-space-cowboy) | `scoop install bogware/dscowboy` |
+
+Manifests here are published automatically by each tool's release workflow. Don't edit them by hand.
