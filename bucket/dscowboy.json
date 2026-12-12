@@ -1,0 +1,22 @@
+{
+    "version": "0.5.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bogware/disk-space-cowboy/releases/download/v0.5.0/dscowboy_0.5.0_windows_amd64.zip",
+            "bin": [
+                "dscowboy.exe"
+            ],
+            "hash": "d35849d016dae1a3cd09839e8809f00b3aa16132995af16b3b24b88679066d5f"
+        },
+        "arm64": {
+            "url": "https://github.com/bogware/disk-space-cowboy/releases/download/v0.5.0/dscowboy_0.5.0_windows_arm64.zip",
+            "bin": [
+                "dscowboy.exe"
+            ],
+            "hash": "3afc5e780ba307fc0ac884ced8ff1b267e27facfb604610c9ea7aef42811bdf6"
+        }
+    },
+    "homepage": "https://github.com/bogware/disk-space-cowboy",
+    "license": "Apache-2.0",
+    "description": "Find and safely reclaim wasted disk space"
+}
