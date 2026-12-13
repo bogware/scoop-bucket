@@ -1,19 +1,19 @@
 {
-    "version": "0.5.0",
+    "version": "0.5.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bogware/disk-space-cowboy/releases/download/v0.5.0/dscowboy_0.5.0_windows_amd64.zip",
+            "url": "https://github.com/bogware/disk-space-cowboy/releases/download/v0.5.1/dscowboy_0.5.1_windows_amd64.zip",
             "bin": [
                 "dscowboy.exe"
             ],
-            "hash": "d35849d016dae1a3cd09839e8809f00b3aa16132995af16b3b24b88679066d5f"
+            "hash": "19df983e82e7ab63e57b286bbb8adb5ce577084729586c5483f3dca157e4fc97"
         },
         "arm64": {
-            "url": "https://github.com/bogware/disk-space-cowboy/releases/download/v0.5.0/dscowboy_0.5.0_windows_arm64.zip",
+            "url": "https://github.com/bogware/disk-space-cowboy/releases/download/v0.5.1/dscowboy_0.5.1_windows_arm64.zip",
             "bin": [
                 "dscowboy.exe"
             ],
-            "hash": "3afc5e780ba307fc0ac884ced8ff1b267e27facfb604610c9ea7aef42811bdf6"
+            "hash": "586b78b315b48113855efea4c2786fd50d06cd543658a99953781cd42a53c2e8"
         }
     },
     "homepage": "https://github.com/bogware/disk-space-cowboy",
