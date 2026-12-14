@@ -8,6 +8,7 @@ scoop bucket add bogware https://github.com/bogware/scoop-bucket
 
 | Tool | Install |
 |---|---|
+| [bilge-pump](https://github.com/bogware/bilge-pump) | `scoop install bogware/bilge-pump` |
 | [Bogform](https://github.com/bogware/bogform) | `scoop install bogware/bogform` |
 | [Disk Space Cowboy](https://github.com/bogware/disk-space-cowboy) | `scoop install bogware/dscowboy` |
 
