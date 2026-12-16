@@ -1,19 +1,19 @@
 {
-    "version": "0.6.1",
+    "version": "0.6.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bogware/bilge-pump/releases/download/v0.6.1/bilge-pump_0.6.1_windows_amd64.zip",
+            "url": "https://github.com/bogware/bilge-pump/releases/download/v0.6.2/bilge-pump_0.6.2_windows_amd64.zip",
             "bin": [
                 "bilge-pump.exe"
             ],
-            "hash": "3bbdcfe7bc778d3a40700ca1bb1b07a1a1797259be8b77df05c80cc8c1be55eb"
+            "hash": "9cd35446a2b7f36dc5325fbd735ed7c84c4f52f79e87503ce06a9cb99c9a8c9b"
         },
         "arm64": {
-            "url": "https://github.com/bogware/bilge-pump/releases/download/v0.6.1/bilge-pump_0.6.1_windows_arm64.zip",
+            "url": "https://github.com/bogware/bilge-pump/releases/download/v0.6.2/bilge-pump_0.6.2_windows_arm64.zip",
             "bin": [
                 "bilge-pump.exe"
             ],
-            "hash": "be506f98a62e6109169e08b227a0f2dd7e03451cd22942b820d4ed57a56cafa5"
+            "hash": "a49aa90ef879e71be01ee3c4bfa6c477cf887dbf4243ba35bac6105fab1768f4"
         }
     },
     "homepage": "https://github.com/bogware/bilge-pump",
